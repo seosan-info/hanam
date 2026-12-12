@@ -55,12 +55,16 @@ border-radius:5px;padding:2px 6px}
 .links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
 .links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
 background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+/* 자료 표는 좁은 화면에서 칸이 눌리지 않도록 최소 폭을 주고, 넘치면 scrollwrap 안에서 가로로 넘긴다 */
 .scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+.scrollwrap>table{min-width:560px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
 th{background:#fafbf8;font-size:12px;color:var(--ink2)}
 td.w{white-space:normal;min-width:120px}
 td.cell{white-space:normal;overflow-wrap:anywhere}
+td.cell.num,td.cell.nw{white-space:nowrap}
+td.cell.w{white-space:normal;overflow-wrap:anywhere;min-width:150px}
 .sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
 .sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
 .sum b{color:var(--gold)}
@@ -495,7 +499,7 @@ footer .fine{font-size:12px;line-height:1.6;margin:0}
 <p class="desc">🎁 배민 배짱할인 — 반반치킨 반값 · 2026.12.14 ~ 12.31</p>
 </li>
 </ul>
-<p class="note"><a href="../../deal/">할인·이벤트 71개 브랜드 전체 보기 →</a></p>
+<p class="note"><a href="../../deal/">할인·이벤트 62개 브랜드 전체 보기 →</a></p>
 <h2>이 지역 다른 동네</h2>
 <nav class="toc"><b>동·읍·면별 보기</b><ul><li><a href="../mangwol-dong/">망월동</a></li><li><a href="../deokpung-dong/">덕풍동</a></li><li><a href="../sinjang-dong/">신장동</a></li><li><a href="../pungsan-dong/">풍산동</a></li><li><a href="../gami-dong/">감이동</a></li><li><a href="../hakam-dong/">학암동</a></li><li><a href="../gamil-dong/">감일동</a></li><li><a href="../gambuk-dong/">감북동</a></li><li><a href="../choi-dong/">초이동</a></li><li><a href="../seon-dong/">선동</a></li><li><a href="../misa-dong/">미사동</a></li><li><a href="../cheonhyeon-dong/">천현동</a></li><li><a href="../">동·읍·면 전체 16곳</a></li></ul></nav>
 </div></main>
